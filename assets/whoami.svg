@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="405" viewBox="0 0 850 405">
+  <defs>
+    <filter id="neon2" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .cmd { font: 600 13px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #e6edf3; }
+      .prompt { fill: #39d353; }
+      .ascii { font: 9.5px 'JetBrains Mono', 'Courier New', monospace; fill: #c9d1d9; white-space: pre; }
+      .label { font: 11px 'JetBrains Mono', Consolas, monospace; fill: #7d8590; }
+      .val { font: 700 22px 'JetBrains Mono', Consolas, monospace; }
+      .axis { font: 9.5px 'JetBrains Mono', Consolas, monospace; fill: #7d8590; }
+    </style>
+  </defs>
+
+  <rect width="850" height="405" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+
+  <text x="425" y="34" text-anchor="middle" class="cmd">
+    <tspan class="prompt">paulohenrif@github</tspan> ~ $ whoami
+  </text>
+
+  <!-- Painel Esquerdo: ASCII -->
+  <rect x="20" y="54" width="382" height="331" rx="10" fill="#090d12" stroke="#21262d"/>
+  <text x="36" y="128.4" class="ascii">.---.</text><text x="36" y="139.6" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.'&#160;&#160;&#160;&#160;&#160;'.</text><text x="36" y="150.8" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/&#160;&#160;o&#160;&#160;&#160;o&#160;&#160;\</text><text x="36" y="162.0" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;|&#160;&#160;&#160;&#160;&#160;^&#160;&#160;&#160;&#160;&#160;|</text><text x="36" y="173.2" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;|&#160;&#160;\_____/&#160;&#160;|</text><text x="36" y="184.4" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/</text><text x="36" y="195.6" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;'._____.'</text><text x="36" y="206.8" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;_.-'&#160;&#160;&#160;&#160;&#160;&#160;&#160;'-._</text><text x="36" y="218.0" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.'&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;_&#160;&#160;&#160;'.</text><text x="36" y="229.2" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/&#160;&#160;&#160;&#160;/&#160;\&#160;&#160;&#160;&#160;&#160;/&#160;\&#160;&#160;&#160;&#160;\</text><text x="36" y="240.4" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;|&#160;&#160;&#160;&#160;|&#160;&#160;&#160;|&#160;&#160;&#160;|&#160;&#160;&#160;|&#160;&#160;&#160;&#160;|</text><text x="36" y="251.6" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;|&#160;&#160;&#160;&#160;|&#160;&#160;&#160;|___|&#160;&#160;&#160;|&#160;&#160;&#160;&#160;|</text><text x="36" y="262.8" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;\&#160;&#160;&#160;&#160;\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/&#160;&#160;&#160;&#160;/</text><text x="36" y="274.0" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;'.&#160;&#160;&#160;'-------'&#160;&#160;&#160;.'</text><text x="36" y="285.2" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;'-._________.-'</text><text x="36" y="296.4" class="ascii"></text><text x="36" y="307.6" class="ascii">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&gt;&#160;paulohenrif.dev</text>
+
+  <!-- Painel Direito: Métricas -->
+  
+  <rect x="420" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="434" y="88" class="label">Current Streak</text>
+  <text x="434" y="113" class="val" fill="#39d353">2d</text>
+  <rect x="624" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="638" y="88" class="label">Longest Streak</text>
+  <text x="638" y="113" class="val" fill="#39d353">29d</text>
+  <rect x="420" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="434" y="156" class="label">Total Commits</text>
+  <text x="434" y="181" class="val" fill="#e6edf3">578</text>
+  <rect x="624" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="638" y="156" class="label">Active Days</text>
+  <text x="638" y="181" class="val" fill="#e6edf3">128</text>
+  <rect x="420" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="434" y="224" class="label">Best Day</text>
+  <text x="434" y="249" class="val" fill="#e6edf3">22</text>
+  <rect x="624" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="638" y="224" class="label">Daily Average</text>
+  <text x="638" y="249" class="val" fill="#e6edf3">1.6</text>
+
+  <!-- Painel Direito: Gráfico Mensal -->
+  <rect x="420" y="274" width="396" height="111" rx="8" fill="#161b22" stroke="#21262d"/>
+  <text x="434" y="291" class="label">Monthly Activity (last 12 months)</text>
+  <rect x="434" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="443.0" y="372" text-anchor="middle" class="axis">12</text><rect x="465" y="351" width="18" height="7" rx="3" fill="#26a641"/><text x="474.0" y="372" text-anchor="middle" class="axis">01</text><rect x="496" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="505.0" y="372" text-anchor="middle" class="axis">02</text><rect x="527" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="536.0" y="372" text-anchor="middle" class="axis">03</text><rect x="558" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="567.0" y="372" text-anchor="middle" class="axis">04</text><rect x="589" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="598.0" y="372" text-anchor="middle" class="axis">05</text><rect x="620" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="629.0" y="372" text-anchor="middle" class="axis">06</text><rect x="651" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="660.0" y="372" text-anchor="middle" class="axis">07</text><rect x="682" y="337" width="18" height="21" rx="3" fill="#26a641"/><text x="691.0" y="372" text-anchor="middle" class="axis">08</text><rect x="713" y="318" width="18" height="40" rx="3" fill="#26a641"/><text x="722.0" y="372" text-anchor="middle" class="axis">09</text><rect x="744" y="328" width="18" height="30" rx="3" fill="#26a641"/><text x="753.0" y="372" text-anchor="middle" class="axis">10</text><rect x="775" y="296" width="18" height="62" rx="3" fill="#39d353" filter="url(#neon2)"/><text x="784.0" y="372" text-anchor="middle" class="axis">11</text>
+</svg>
