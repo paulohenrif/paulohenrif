@@ -1,33 +1,16 @@
-# Olá, eu sou o Paulo!
-
-Desenvolvedor em constante aprendizado.
-
-## Sobre Mim
-
-Atualmente estou trabalhando em **Projetos Pessoais.**
-
-## Linguagens e Ferramentas
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,nodejs,python,git,docker,linux" alt="Minhas Habilidades" />
-  </a>
-</p>
-
-## Estatísticas do GitHub
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=paulohenrif&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do paulohenrif"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=paulohenrif&layout=compact&langs_count=7&theme=radical" alt="Linguagens mais usadas"/>
+  <img src="./assets/contributions.svg" alt="GitHub Contributions" width="100%" />
 </p>
 
-## Minhas Contribuições
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paulohenrif/paulohenrif/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/paulohenrif/paulohenrif/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/paulohenrif/paulohenrif/output/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="./assets/whoami.svg" alt="Whoami Stats" width="100%" />
 </p>
 
-
-
+<p align="center">
+  <code>paulohenrif@github ~ $ ./skills.sh</code><br/><br/>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=39d353" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=39d353" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=39d353" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=39d353" />
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=39d353" />
+</p>
