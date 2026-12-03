@@ -31,16 +31,16 @@
   
   <rect x="420" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="88" class="label">Current Streak</text>
-  <text x="434" y="113" class="val" fill="#39d353">3d</text>
+  <text x="434" y="113" class="val" fill="#39d353">1d</text>
   <rect x="624" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="88" class="label">Longest Streak</text>
   <text x="638" y="113" class="val" fill="#39d353">29d</text>
   <rect x="420" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="156" class="label">Total Commits</text>
-  <text x="434" y="181" class="val" fill="#e6edf3">561</text>
+  <text x="434" y="181" class="val" fill="#e6edf3">563</text>
   <rect x="624" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="156" class="label">Active Days</text>
-  <text x="638" y="181" class="val" fill="#e6edf3">115</text>
+  <text x="638" y="181" class="val" fill="#e6edf3">116</text>
   <rect x="420" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="224" class="label">Best Day</text>
   <text x="434" y="249" class="val" fill="#e6edf3">28</text>
@@ -51,5 +51,5 @@
   <!-- Painel Direito: Gráfico Mensal -->
   <rect x="420" y="274" width="396" height="111" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="291" class="label">Monthly Activity (last 12 months)</text>
-  <rect x="434" y="351" width="18" height="7" rx="3" fill="#26a641"/><text x="443.0" y="372" text-anchor="middle" class="axis">01</text><rect x="465" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="474.0" y="372" text-anchor="middle" class="axis">02</text><rect x="496" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="505.0" y="372" text-anchor="middle" class="axis">03</text><rect x="527" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="536.0" y="372" text-anchor="middle" class="axis">04</text><rect x="558" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="567.0" y="372" text-anchor="middle" class="axis">05</text><rect x="589" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="598.0" y="372" text-anchor="middle" class="axis">06</text><rect x="620" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="629.0" y="372" text-anchor="middle" class="axis">07</text><rect x="651" y="342" width="18" height="16" rx="3" fill="#26a641"/><text x="660.0" y="372" text-anchor="middle" class="axis">08</text><rect x="682" y="321" width="18" height="37" rx="3" fill="#26a641"/><text x="691.0" y="372" text-anchor="middle" class="axis">09</text><rect x="713" y="331" width="18" height="27" rx="3" fill="#26a641"/><text x="722.0" y="372" text-anchor="middle" class="axis">10</text><rect x="744" y="296" width="18" height="62" rx="3" fill="#39d353" filter="url(#neon2)"/><text x="753.0" y="372" text-anchor="middle" class="axis">11</text><rect x="775" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="784.0" y="372" text-anchor="middle" class="axis">12</text>
+  <rect x="434" y="351" width="18" height="7" rx="3" fill="#26a641"/><text x="443.0" y="372" text-anchor="middle" class="axis">01</text><rect x="465" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="474.0" y="372" text-anchor="middle" class="axis">02</text><rect x="496" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="505.0" y="372" text-anchor="middle" class="axis">03</text><rect x="527" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="536.0" y="372" text-anchor="middle" class="axis">04</text><rect x="558" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="567.0" y="372" text-anchor="middle" class="axis">05</text><rect x="589" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="598.0" y="372" text-anchor="middle" class="axis">06</text><rect x="620" y="355" width="18" height="3" rx="3" fill="#26a641"/><text x="629.0" y="372" text-anchor="middle" class="axis">07</text><rect x="651" y="342" width="18" height="16" rx="3" fill="#26a641"/><text x="660.0" y="372" text-anchor="middle" class="axis">08</text><rect x="682" y="321" width="18" height="37" rx="3" fill="#26a641"/><text x="691.0" y="372" text-anchor="middle" class="axis">09</text><rect x="713" y="331" width="18" height="27" rx="3" fill="#26a641"/><text x="722.0" y="372" text-anchor="middle" class="axis">10</text><rect x="744" y="296" width="18" height="62" rx="3" fill="#39d353" filter="url(#neon2)"/><text x="753.0" y="372" text-anchor="middle" class="axis">11</text><rect x="775" y="354" width="18" height="4" rx="3" fill="#26a641"/><text x="784.0" y="372" text-anchor="middle" class="axis">12</text>
 </svg>
