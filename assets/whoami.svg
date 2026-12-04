@@ -31,16 +31,16 @@
   
   <rect x="420" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="88" class="label">Current Streak</text>
-  <text x="434" y="113" class="val" fill="#39d353">1d</text>
+  <text x="434" y="113" class="val" fill="#39d353">2d</text>
   <rect x="624" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="88" class="label">Longest Streak</text>
   <text x="638" y="113" class="val" fill="#39d353">29d</text>
   <rect x="420" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="156" class="label">Total Commits</text>
-  <text x="434" y="181" class="val" fill="#e6edf3">563</text>
+  <text x="434" y="181" class="val" fill="#e6edf3">568</text>
   <rect x="624" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="156" class="label">Active Days</text>
-  <text x="638" y="181" class="val" fill="#e6edf3">116</text>
+  <text x="638" y="181" class="val" fill="#e6edf3">117</text>
   <rect x="420" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="224" class="label">Best Day</text>
   <text x="434" y="249" class="val" fill="#e6edf3">28</text>
