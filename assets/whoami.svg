@@ -40,13 +40,13 @@
   <text x="434" y="181" class="val" fill="#e6edf3">568</text>
   <rect x="624" y="136" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="156" class="label">Active Days</text>
-  <text x="638" y="181" class="val" fill="#e6edf3">117</text>
+  <text x="638" y="181" class="val" fill="#e6edf3">116</text>
   <rect x="420" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="224" class="label">Best Day</text>
   <text x="434" y="249" class="val" fill="#e6edf3">28</text>
   <rect x="624" y="204" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="224" class="label">Daily Average</text>
-  <text x="638" y="249" class="val" fill="#e6edf3">1.5</text>
+  <text x="638" y="249" class="val" fill="#e6edf3">1.6</text>
 
   <!-- Painel Direito: Gráfico Mensal -->
   <rect x="420" y="274" width="396" height="111" rx="8" fill="#161b22" stroke="#21262d"/>
