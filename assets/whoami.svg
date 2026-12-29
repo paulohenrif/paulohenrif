@@ -31,7 +31,7 @@
   
   <rect x="420" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="434" y="88" class="label">Current Streak</text>
-  <text x="434" y="113" class="val" fill="#39d353">2d</text>
+  <text x="434" y="113" class="val" fill="#39d353">0d</text>
   <rect x="624" y="68" width="192" height="58" rx="8" fill="#161b22" stroke="#21262d"/>
   <text x="638" y="88" class="label">Longest Streak</text>
   <text x="638" y="113" class="val" fill="#39d353">29d</text>
